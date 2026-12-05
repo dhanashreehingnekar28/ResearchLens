@@ -110,12 +110,13 @@ def login(payload: LoginRequest, request: Request, response: Response, db: Sessi
         raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail="Account is deactivated.")
 
     token = create_access_token(user.id, user.role)
+    is_https = settings.BACKEND_URL.startswith("https://")
     response.set_cookie(
         key=COOKIE_NAME,
         value=token,
         httponly=True,
-        samesite="lax",
-        secure=False,
+        samesite="none" if is_https else "lax",
+        secure=is_https,
         max_age=settings.ACCESS_TOKEN_EXPIRE_MINUTES * 60,
     )
     _log_audit(db, user.id, "user_login", f"Login from {user.email}")

@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:15,000
+ResearchLens – An Intelligent Research and Brief Generation System
+
+2
+00:00:15,000 --> 00:00:35,000
+Problem: Time-consuming research, scattered information and unsupported claims.
+
+3
+00:00:35,000 --> 00:00:55,000
+Secure Authentication | Researcher Dashboard | Research History
+
+4
+00:00:55,000 --> 00:01:35,000
+Research Planning → Web Research → Information Extraction → Fact Verification → Market Analysis → Report Generation
+
+5
+00:01:35,000 --> 00:02:00,000
+Evidence-Based Research | Source Citations | Claim Verification
+
+6
+00:02:00,000 --> 00:02:15,000
+Responsible AI | Source Transparency | Human Approval
+
+7
+00:02:15,000 --> 00:02:30,000
+ResearchLens – Making Research More Organized, Efficient and Transparent.
